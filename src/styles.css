@@ -1915,3 +1915,11 @@ button {
     bottom: calc(62px + env(safe-area-inset-bottom));
   }
 }
+
+/* Persistent brand glyph; existing board and canvas controls keep their semantics. */
+.topbar__brand{display:flex;align-items:center;justify-content:center;flex:0 0 30px;width:30px;height:30px}
+.topbar__brand img{display:block;width:30px;height:30px}
+.editor--drawer-open .topbar__brand{visibility:hidden;pointer-events:none}
+@media(max-width:520px){.topbar__brand{width:24px;height:24px;flex-basis:24px}.topbar__brand img{width:24px;height:24px}}
+
+.board-drawer__brand{display:flex;align-items:center;gap:7px}.board-drawer__brand img{flex:none}

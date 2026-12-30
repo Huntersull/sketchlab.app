@@ -358,7 +358,9 @@ export async function mountEditor(
     shareBtn,
   );
 
-  const topbar = h("header", { class: "topbar" }, menuBtn, topbarSlide);
+  const brand = h("div", { class: "topbar__brand", role: "img", "aria-label": "Sketch Lab" },
+    h("img", { src: `${import.meta.env.BASE_URL}brand.svg`, width: "30", height: "30", alt: "" }));
+  const topbar = h("header", { class: "topbar" }, brand, menuBtn, topbarSlide);
 
   // ---- tool rail ----
   const toolbar = h("div", { class: "toolbar" });
