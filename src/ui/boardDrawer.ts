@@ -78,7 +78,7 @@ export class BoardDrawer {
       h(
         "div",
         { class: "board-drawer__header" },
-        h("h2", null, "Boards"),
+        h("h2", { class: "board-drawer__brand" }, h("img", { src: "./brand.svg", width: "25", height: "25", alt: "" }), " Boards"),
         closeBtn,
       ),
       newBtn,
